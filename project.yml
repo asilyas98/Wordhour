@@ -1,0 +1,76 @@
+# XcodeGen spec — Codemagic turns this into WordHour.xcodeproj (no Mac needed).
+name: WordHour
+options:
+  bundleIdPrefix: com.simpleai
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    VERSIONING_SYSTEM: apple-generic
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGN_STYLE: Manual
+
+targets:
+  WordHour:
+    type: application
+    platform: iOS
+    sources:
+      - path: WordHour
+      - path: Shared
+    dependencies:
+      - target: WordHourWidget
+    info:
+      path: WordHour/Info.plist
+      properties:
+        CFBundleDisplayName: WordHour
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    entitlements:
+      path: WordHour/WordHour.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.simpleai.wordhour
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.simpleai.wordhour
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    scheme: {}
+
+  WordHourWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: WordHourWidget
+      - path: Shared
+    info:
+      path: WordHourWidget/Info.plist
+      properties:
+        CFBundleDisplayName: WordHour
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: WordHourWidget/WordHourWidget.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.simpleai.wordhour
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.simpleai.wordhour.widget
+        SKIP_INSTALL: YES

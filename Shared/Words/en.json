@@ -1,0 +1,362 @@
+[
+ {
+  "word": "ubiquitous",
+  "pos": "adj",
+  "meaning": "present, appearing, or found everywhere"
+ },
+ {
+  "word": "ephemeral",
+  "pos": "adj",
+  "meaning": "lasting for a very short time"
+ },
+ {
+  "word": "meticulous",
+  "pos": "adj",
+  "meaning": "showing great attention to detail; very careful and precise"
+ },
+ {
+  "word": "pragmatic",
+  "pos": "adj",
+  "meaning": "dealing with things sensibly and realistically"
+ },
+ {
+  "word": "ambiguous",
+  "pos": "adj",
+  "meaning": "open to more than one interpretation"
+ },
+ {
+  "word": "corroborate",
+  "pos": "verb",
+  "meaning": "to confirm or give support to a statement or theory"
+ },
+ {
+  "word": "juxtapose",
+  "pos": "verb",
+  "meaning": "to place side by side for contrasting effect"
+ },
+ {
+  "word": "paradigm",
+  "pos": "noun",
+  "meaning": "a typical model or framework of ideas"
+ },
+ {
+  "word": "empirical",
+  "pos": "adj",
+  "meaning": "based on observation or experience rather than theory"
+ },
+ {
+  "word": "mitigate",
+  "pos": "verb",
+  "meaning": "to make something less severe or serious"
+ },
+ {
+  "word": "cogent",
+  "pos": "adj",
+  "meaning": "clear, logical, and convincing"
+ },
+ {
+  "word": "esoteric",
+  "pos": "adj",
+  "meaning": "understood by only a small group with specialized knowledge"
+ },
+ {
+  "word": "benevolent",
+  "pos": "adj",
+  "meaning": "well-meaning and kindly"
+ },
+ {
+  "word": "candid",
+  "pos": "adj",
+  "meaning": "truthful and straightforward; frank"
+ },
+ {
+  "word": "conundrum",
+  "pos": "noun",
+  "meaning": "a confusing and difficult problem or question"
+ },
+ {
+  "word": "deference",
+  "pos": "noun",
+  "meaning": "polite respect and willingness to yield to another"
+ },
+ {
+  "word": "didactic",
+  "pos": "adj",
+  "meaning": "intended to teach, often with a moral lesson"
+ },
+ {
+  "word": "elucidate",
+  "pos": "verb",
+  "meaning": "to make something clear; to explain"
+ },
+ {
+  "word": "enigmatic",
+  "pos": "adj",
+  "meaning": "difficult to interpret or understand; mysterious"
+ },
+ {
+  "word": "exacerbate",
+  "pos": "verb",
+  "meaning": "to make a problem or situation worse"
+ },
+ {
+  "word": "fastidious",
+  "pos": "adj",
+  "meaning": "very attentive to accuracy and detail"
+ },
+ {
+  "word": "gregarious",
+  "pos": "adj",
+  "meaning": "fond of company; sociable"
+ },
+ {
+  "word": "hypothesis",
+  "pos": "noun",
+  "meaning": "a proposed explanation used as a starting point for investigation"
+ },
+ {
+  "word": "inherent",
+  "pos": "adj",
+  "meaning": "existing as a permanent, essential quality"
+ },
+ {
+  "word": "innocuous",
+  "pos": "adj",
+  "meaning": "not harmful or offensive"
+ },
+ {
+  "word": "laconic",
+  "pos": "adj",
+  "meaning": "using very few words"
+ },
+ {
+  "word": "lucid",
+  "pos": "adj",
+  "meaning": "expressed clearly; easy to understand"
+ },
+ {
+  "word": "magnanimous",
+  "pos": "adj",
+  "meaning": "generous or forgiving, especially toward a rival"
+ },
+ {
+  "word": "nuance",
+  "pos": "noun",
+  "meaning": "a subtle difference in meaning, expression, or sound"
+ },
+ {
+  "word": "obsolete",
+  "pos": "adj",
+  "meaning": "no longer produced or used; out of date"
+ },
+ {
+  "word": "paucity",
+  "pos": "noun",
+  "meaning": "the presence of something in too small an amount"
+ },
+ {
+  "word": "perfunctory",
+  "pos": "adj",
+  "meaning": "done with minimal effort or care"
+ },
+ {
+  "word": "plausible",
+  "pos": "adj",
+  "meaning": "seeming reasonable or probable"
+ },
+ {
+  "word": "precocious",
+  "pos": "adj",
+  "meaning": "having developed abilities earlier than usual"
+ },
+ {
+  "word": "prudent",
+  "pos": "adj",
+  "meaning": "acting with care and thought for the future"
+ },
+ {
+  "word": "quintessential",
+  "pos": "adj",
+  "meaning": "representing the most perfect example of something"
+ },
+ {
+  "word": "reciprocal",
+  "pos": "adj",
+  "meaning": "given or felt by each toward the other; mutual"
+ },
+ {
+  "word": "resilient",
+  "pos": "adj",
+  "meaning": "able to recover quickly from difficulties"
+ },
+ {
+  "word": "scrutinize",
+  "pos": "verb",
+  "meaning": "to examine closely and thoroughly"
+ },
+ {
+  "word": "substantiate",
+  "pos": "verb",
+  "meaning": "to provide evidence that proves something is true"
+ },
+ {
+  "word": "superfluous",
+  "pos": "adj",
+  "meaning": "unnecessary, especially by being more than enough"
+ },
+ {
+  "word": "tenacious",
+  "pos": "adj",
+  "meaning": "holding firmly to something; persistent"
+ },
+ {
+  "word": "tenuous",
+  "pos": "adj",
+  "meaning": "very weak or slight"
+ },
+ {
+  "word": "vindicate",
+  "pos": "verb",
+  "meaning": "to clear of blame; to show to be right"
+ },
+ {
+  "word": "volatile",
+  "pos": "adj",
+  "meaning": "liable to change rapidly and unpredictably"
+ },
+ {
+  "word": "zealous",
+  "pos": "adj",
+  "meaning": "having great energy or enthusiasm for a cause"
+ },
+ {
+  "word": "alleviate",
+  "pos": "verb",
+  "meaning": "to make suffering or a problem less severe"
+ },
+ {
+  "word": "anomaly",
+  "pos": "noun",
+  "meaning": "something that deviates from what is standard or expected"
+ },
+ {
+  "word": "arbitrary",
+  "pos": "adj",
+  "meaning": "based on random choice rather than reason"
+ },
+ {
+  "word": "articulate",
+  "pos": "verb",
+  "meaning": "to express an idea clearly and effectively"
+ },
+ {
+  "word": "coherent",
+  "pos": "adj",
+  "meaning": "logical and consistent"
+ },
+ {
+  "word": "comprehensive",
+  "pos": "adj",
+  "meaning": "including all or nearly all elements or aspects"
+ },
+ {
+  "word": "contemplate",
+  "pos": "verb",
+  "meaning": "to think about something deeply and at length"
+ },
+ {
+  "word": "discern",
+  "pos": "verb",
+  "meaning": "to perceive or recognize, often with difficulty"
+ },
+ {
+  "word": "disparate",
+  "pos": "adj",
+  "meaning": "fundamentally different in kind"
+ },
+ {
+  "word": "eloquent",
+  "pos": "adj",
+  "meaning": "fluent and persuasive in speaking or writing"
+ },
+ {
+  "word": "feasible",
+  "pos": "adj",
+  "meaning": "possible to do easily or practically"
+ },
+ {
+  "word": "implicit",
+  "pos": "adj",
+  "meaning": "implied though not plainly expressed"
+ },
+ {
+  "word": "incessant",
+  "pos": "adj",
+  "meaning": "continuing without pause or interruption"
+ },
+ {
+  "word": "infer",
+  "pos": "verb",
+  "meaning": "to conclude from evidence and reasoning"
+ },
+ {
+  "word": "integrity",
+  "pos": "noun",
+  "meaning": "the quality of being honest and having strong moral principles"
+ },
+ {
+  "word": "objective",
+  "pos": "adj",
+  "meaning": "not influenced by personal feelings; based on facts"
+ },
+ {
+  "word": "proliferate",
+  "pos": "verb",
+  "meaning": "to increase rapidly in number"
+ },
+ {
+  "word": "rhetoric",
+  "pos": "noun",
+  "meaning": "the art of effective or persuasive speaking or writing"
+ },
+ {
+  "word": "synthesize",
+  "pos": "verb",
+  "meaning": "to combine separate elements into a coherent whole"
+ },
+ {
+  "word": "undermine",
+  "pos": "verb",
+  "meaning": "to weaken gradually, often in a hidden way"
+ },
+ {
+  "word": "verbose",
+  "pos": "adj",
+  "meaning": "using more words than needed"
+ },
+ {
+  "word": "wary",
+  "pos": "adj",
+  "meaning": "cautious about possible dangers or problems"
+ },
+ {
+  "word": "advocate",
+  "pos": "verb",
+  "meaning": "to publicly recommend or support"
+ },
+ {
+  "word": "benign",
+  "pos": "adj",
+  "meaning": "gentle and kindly; not harmful"
+ },
+ {
+  "word": "catalyst",
+  "pos": "noun",
+  "meaning": "something that causes or speeds up significant change"
+ },
+ {
+  "word": "diligent",
+  "pos": "adj",
+  "meaning": "showing steady care and effort in one's work"
+ }
+]

@@ -1,0 +1,434 @@
+[
+ {
+  "word": "زائل",
+  "pron": "zāʾil",
+  "pos": "adj",
+  "meaning": "ephemeral, fleeting"
+ },
+ {
+  "word": "منتشر",
+  "pron": "muntashir",
+  "pos": "adj",
+  "meaning": "widespread, prevalent"
+ },
+ {
+  "word": "دقيق",
+  "pron": "daqīq",
+  "pos": "adj",
+  "meaning": "meticulous, precise"
+ },
+ {
+  "word": "واقعي",
+  "pron": "wāqiʿī",
+  "pos": "adj",
+  "meaning": "realistic, pragmatic"
+ },
+ {
+  "word": "غامض",
+  "pron": "ghāmiḍ",
+  "pos": "adj",
+  "meaning": "ambiguous, obscure"
+ },
+ {
+  "word": "أكّد",
+  "pron": "akkada",
+  "pos": "verb",
+  "meaning": "to confirm, corroborate"
+ },
+ {
+  "word": "نموذج",
+  "pron": "namūdhaj",
+  "pos": "noun",
+  "meaning": "model, paradigm"
+ },
+ {
+  "word": "تجريبي",
+  "pron": "tajrībī",
+  "pos": "adj",
+  "meaning": "empirical, experimental"
+ },
+ {
+  "word": "خفّف",
+  "pron": "khaffafa",
+  "pos": "verb",
+  "meaning": "to mitigate, lessen"
+ },
+ {
+  "word": "فرضية",
+  "pron": "farḍiyya",
+  "pos": "noun",
+  "meaning": "hypothesis"
+ },
+ {
+  "word": "متأصّل",
+  "pron": "mutaʾaṣṣil",
+  "pos": "adj",
+  "meaning": "inherent, deep-rooted"
+ },
+ {
+  "word": "موجز",
+  "pron": "mūjaz",
+  "pos": "adj",
+  "meaning": "concise, brief"
+ },
+ {
+  "word": "واضح",
+  "pron": "wāḍiḥ",
+  "pos": "adj",
+  "meaning": "clear, lucid"
+ },
+ {
+  "word": "كريم",
+  "pron": "karīm",
+  "pos": "adj",
+  "meaning": "generous, magnanimous"
+ },
+ {
+  "word": "دلالة",
+  "pron": "dalāla",
+  "pos": "noun",
+  "meaning": "connotation, significance"
+ },
+ {
+  "word": "مهجور",
+  "pron": "mahjūr",
+  "pos": "adj",
+  "meaning": "obsolete, abandoned"
+ },
+ {
+  "word": "ندرة",
+  "pron": "nudra",
+  "pos": "noun",
+  "meaning": "scarcity"
+ },
+ {
+  "word": "معقول",
+  "pron": "maʿqūl",
+  "pos": "adj",
+  "meaning": "reasonable, plausible"
+ },
+ {
+  "word": "حكيم",
+  "pron": "ḥakīm",
+  "pos": "adj",
+  "meaning": "wise, prudent"
+ },
+ {
+  "word": "متبادل",
+  "pron": "mutabādal",
+  "pos": "adj",
+  "meaning": "mutual, reciprocal"
+ },
+ {
+  "word": "صامد",
+  "pron": "ṣāmid",
+  "pos": "adj",
+  "meaning": "resilient, steadfast"
+ },
+ {
+  "word": "تمحيص",
+  "pron": "tamḥīṣ",
+  "pos": "noun",
+  "meaning": "scrutiny, close examination"
+ },
+ {
+  "word": "زائد",
+  "pron": "zāʾid",
+  "pos": "adj",
+  "meaning": "superfluous, excess"
+ },
+ {
+  "word": "مثابر",
+  "pron": "muthābir",
+  "pos": "adj",
+  "meaning": "persistent, tenacious"
+ },
+ {
+  "word": "متقلّب",
+  "pron": "mutaqallib",
+  "pos": "adj",
+  "meaning": "volatile, changeable"
+ },
+ {
+  "word": "شذوذ",
+  "pron": "shudhūdh",
+  "pos": "noun",
+  "meaning": "anomaly, deviation"
+ },
+ {
+  "word": "اعتباطي",
+  "pron": "iʿtibāṭī",
+  "pos": "adj",
+  "meaning": "arbitrary"
+ },
+ {
+  "word": "متماسك",
+  "pron": "mutamāsik",
+  "pos": "adj",
+  "meaning": "coherent, cohesive"
+ },
+ {
+  "word": "شامل",
+  "pron": "shāmil",
+  "pos": "adj",
+  "meaning": "comprehensive"
+ },
+ {
+  "word": "تأمّل",
+  "pron": "taʾammala",
+  "pos": "verb",
+  "meaning": "to contemplate, reflect"
+ },
+ {
+  "word": "بليغ",
+  "pron": "balīgh",
+  "pos": "adj",
+  "meaning": "eloquent"
+ },
+ {
+  "word": "ممكن",
+  "pron": "mumkin",
+  "pos": "adj",
+  "meaning": "possible, feasible"
+ },
+ {
+  "word": "ضمني",
+  "pron": "ḍimnī",
+  "pos": "adj",
+  "meaning": "implicit"
+ },
+ {
+  "word": "مستمر",
+  "pron": "mustamirr",
+  "pos": "adj",
+  "meaning": "continuous, ongoing"
+ },
+ {
+  "word": "استنتج",
+  "pron": "istantaja",
+  "pos": "verb",
+  "meaning": "to infer, conclude"
+ },
+ {
+  "word": "نزاهة",
+  "pron": "nazāha",
+  "pos": "noun",
+  "meaning": "integrity"
+ },
+ {
+  "word": "بلاغة",
+  "pron": "balāgha",
+  "pos": "noun",
+  "meaning": "rhetoric, eloquence"
+ },
+ {
+  "word": "قوّض",
+  "pron": "qawwaḍa",
+  "pos": "verb",
+  "meaning": "to undermine"
+ },
+ {
+  "word": "حذِر",
+  "pron": "ḥadhir",
+  "pos": "adj",
+  "meaning": "wary, cautious"
+ },
+ {
+  "word": "دافع عن",
+  "pron": "dāfaʿa ʿan",
+  "pos": "verb",
+  "meaning": "to advocate, defend"
+ },
+ {
+  "word": "محفّز",
+  "pron": "muḥaffiz",
+  "pos": "noun",
+  "meaning": "catalyst, stimulus"
+ },
+ {
+  "word": "مجتهد",
+  "pron": "mujtahid",
+  "pos": "adj",
+  "meaning": "diligent, hardworking"
+ },
+ {
+  "word": "فطِن",
+  "pron": "faṭin",
+  "pos": "adj",
+  "meaning": "perceptive, astute"
+ },
+ {
+  "word": "تحدٍّ",
+  "pron": "taḥaddin",
+  "pos": "noun",
+  "meaning": "challenge"
+ },
+ {
+  "word": "معرفة",
+  "pron": "maʿrifa",
+  "pos": "noun",
+  "meaning": "knowledge"
+ },
+ {
+  "word": "بحث",
+  "pron": "baḥth",
+  "pos": "noun",
+  "meaning": "research"
+ },
+ {
+  "word": "تحليل",
+  "pron": "taḥlīl",
+  "pos": "noun",
+  "meaning": "analysis"
+ },
+ {
+  "word": "حجّة",
+  "pron": "ḥujja",
+  "pos": "noun",
+  "meaning": "argument, proof"
+ },
+ {
+  "word": "دليل",
+  "pron": "dalīl",
+  "pos": "noun",
+  "meaning": "evidence"
+ },
+ {
+  "word": "ظاهرة",
+  "pron": "ẓāhira",
+  "pos": "noun",
+  "meaning": "phenomenon"
+ },
+ {
+  "word": "تدريجي",
+  "pron": "tadrījī",
+  "pos": "adj",
+  "meaning": "gradual"
+ },
+ {
+  "word": "مستدام",
+  "pron": "mustadām",
+  "pos": "adj",
+  "meaning": "sustainable"
+ },
+ {
+  "word": "عزّز",
+  "pron": "ʿazzaza",
+  "pos": "verb",
+  "meaning": "to reinforce, foster"
+ },
+ {
+  "word": "منهجية",
+  "pron": "manhajiyya",
+  "pos": "noun",
+  "meaning": "methodology"
+ },
+ {
+  "word": "مع ذلك",
+  "pron": "maʿa dhālika",
+  "pos": "adv",
+  "meaning": "nevertheless"
+ },
+ {
+  "word": "علاوة على ذلك",
+  "pron": "ʿilāwa ʿalā dhālika",
+  "pos": "adv",
+  "meaning": "moreover"
+ },
+ {
+  "word": "جوهري",
+  "pron": "jawharī",
+  "pos": "adj",
+  "meaning": "essential, fundamental"
+ },
+ {
+  "word": "مفهوم",
+  "pron": "mafhūm",
+  "pos": "noun",
+  "meaning": "concept"
+ },
+ {
+  "word": "إشكالية",
+  "pron": "ishkāliyya",
+  "pos": "noun",
+  "meaning": "problematic issue, dilemma"
+ },
+ {
+  "word": "نظرية",
+  "pron": "naẓariyya",
+  "pos": "noun",
+  "meaning": "theory"
+ },
+ {
+  "word": "مصطلح",
+  "pron": "muṣṭalaḥ",
+  "pos": "noun",
+  "meaning": "term, terminology"
+ },
+ {
+  "word": "استقصاء",
+  "pron": "istiqṣāʾ",
+  "pos": "noun",
+  "meaning": "inquiry, investigation"
+ },
+ {
+  "word": "موضوعي",
+  "pron": "mawḍūʿī",
+  "pos": "adj",
+  "meaning": "objective"
+ },
+ {
+  "word": "ذاتي",
+  "pron": "dhātī",
+  "pos": "adj",
+  "meaning": "subjective"
+ },
+ {
+  "word": "بديهي",
+  "pron": "badīhī",
+  "pos": "adj",
+  "meaning": "self-evident, intuitive"
+ },
+ {
+  "word": "تناقض",
+  "pron": "tanāquḍ",
+  "pos": "noun",
+  "meaning": "contradiction"
+ },
+ {
+  "word": "مقارنة",
+  "pron": "muqārana",
+  "pos": "noun",
+  "meaning": "comparison"
+ },
+ {
+  "word": "افتراض",
+  "pron": "iftirāḍ",
+  "pos": "noun",
+  "meaning": "assumption"
+ },
+ {
+  "word": "استنباط",
+  "pron": "istinbāṭ",
+  "pos": "noun",
+  "meaning": "deduction, derivation"
+ },
+ {
+  "word": "منطق",
+  "pron": "manṭiq",
+  "pos": "noun",
+  "meaning": "logic"
+ },
+ {
+  "word": "تجريد",
+  "pron": "tajrīd",
+  "pos": "noun",
+  "meaning": "abstraction"
+ },
+ {
+  "word": "إبداع",
+  "pron": "ibdāʿ",
+  "pos": "noun",
+  "meaning": "creativity"
+ }
+]

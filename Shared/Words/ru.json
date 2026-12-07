@@ -1,0 +1,434 @@
+[
+ {
+  "word": "мимолётный",
+  "pron": "mimolyotnyy",
+  "pos": "adj",
+  "meaning": "fleeting, ephemeral"
+ },
+ {
+  "word": "повсеместный",
+  "pron": "povsemestnyy",
+  "pos": "adj",
+  "meaning": "ubiquitous, widespread"
+ },
+ {
+  "word": "скрупулёзный",
+  "pron": "skrupulyoznyy",
+  "pos": "adj",
+  "meaning": "meticulous, scrupulous"
+ },
+ {
+  "word": "прагматичный",
+  "pron": "pragmatichnyy",
+  "pos": "adj",
+  "meaning": "pragmatic"
+ },
+ {
+  "word": "двусмысленный",
+  "pron": "dvusmyslennyy",
+  "pos": "adj",
+  "meaning": "ambiguous"
+ },
+ {
+  "word": "подтверждать",
+  "pron": "podtverzhdat",
+  "pos": "verb",
+  "meaning": "to confirm, corroborate"
+ },
+ {
+  "word": "парадигма",
+  "pron": "paradigma",
+  "pos": "noun",
+  "meaning": "paradigm"
+ },
+ {
+  "word": "эмпирический",
+  "pron": "empiricheskiy",
+  "pos": "adj",
+  "meaning": "empirical"
+ },
+ {
+  "word": "смягчать",
+  "pron": "smyagchat",
+  "pos": "verb",
+  "meaning": "to mitigate, soften"
+ },
+ {
+  "word": "гипотеза",
+  "pron": "gipoteza",
+  "pos": "noun",
+  "meaning": "hypothesis"
+ },
+ {
+  "word": "присущий",
+  "pron": "prisushchiy",
+  "pos": "adj",
+  "meaning": "inherent"
+ },
+ {
+  "word": "безобидный",
+  "pron": "bezobidnyy",
+  "pos": "adj",
+  "meaning": "harmless, innocuous"
+ },
+ {
+  "word": "лаконичный",
+  "pron": "lakonichnyy",
+  "pos": "adj",
+  "meaning": "laconic, concise"
+ },
+ {
+  "word": "ясный",
+  "pron": "yasnyy",
+  "pos": "adj",
+  "meaning": "clear, lucid"
+ },
+ {
+  "word": "великодушный",
+  "pron": "velikodushnyy",
+  "pos": "adj",
+  "meaning": "magnanimous"
+ },
+ {
+  "word": "оттенок",
+  "pron": "ottenok",
+  "pos": "noun",
+  "meaning": "shade, nuance"
+ },
+ {
+  "word": "устаревший",
+  "pron": "ustarevshiy",
+  "pos": "adj",
+  "meaning": "obsolete, outdated"
+ },
+ {
+  "word": "нехватка",
+  "pron": "nekhvatka",
+  "pos": "noun",
+  "meaning": "shortage"
+ },
+ {
+  "word": "правдоподобный",
+  "pron": "pravdopodobnyy",
+  "pos": "adj",
+  "meaning": "plausible"
+ },
+ {
+  "word": "благоразумный",
+  "pron": "blagorazumnyy",
+  "pos": "adj",
+  "meaning": "prudent"
+ },
+ {
+  "word": "взаимный",
+  "pron": "vzaimnyy",
+  "pos": "adj",
+  "meaning": "mutual, reciprocal"
+ },
+ {
+  "word": "стойкий",
+  "pron": "stoykiy",
+  "pos": "adj",
+  "meaning": "resilient, steadfast"
+ },
+ {
+  "word": "исследовать",
+  "pron": "issledovat",
+  "pos": "verb",
+  "meaning": "to research, investigate"
+ },
+ {
+  "word": "излишний",
+  "pron": "izlishniy",
+  "pos": "adj",
+  "meaning": "superfluous"
+ },
+ {
+  "word": "упорный",
+  "pron": "upornyy",
+  "pos": "adj",
+  "meaning": "persistent, tenacious"
+ },
+ {
+  "word": "изменчивый",
+  "pron": "izmenchivyy",
+  "pos": "adj",
+  "meaning": "changeable, volatile"
+ },
+ {
+  "word": "аномалия",
+  "pron": "anomaliya",
+  "pos": "noun",
+  "meaning": "anomaly"
+ },
+ {
+  "word": "произвольный",
+  "pron": "proizvolnyy",
+  "pos": "adj",
+  "meaning": "arbitrary"
+ },
+ {
+  "word": "последовательный",
+  "pron": "posledovatelnyy",
+  "pos": "adj",
+  "meaning": "consistent, coherent"
+ },
+ {
+  "word": "всесторонний",
+  "pron": "vsestoronniy",
+  "pos": "adj",
+  "meaning": "comprehensive"
+ },
+ {
+  "word": "размышлять",
+  "pron": "razmyshlyat",
+  "pos": "verb",
+  "meaning": "to reflect, contemplate"
+ },
+ {
+  "word": "различать",
+  "pron": "razlichat",
+  "pos": "verb",
+  "meaning": "to distinguish, discern"
+ },
+ {
+  "word": "красноречивый",
+  "pron": "krasnorechivyy",
+  "pos": "adj",
+  "meaning": "eloquent"
+ },
+ {
+  "word": "осуществимый",
+  "pron": "osushchestvimyy",
+  "pos": "adj",
+  "meaning": "feasible"
+ },
+ {
+  "word": "неявный",
+  "pron": "neyavnyy",
+  "pos": "adj",
+  "meaning": "implicit"
+ },
+ {
+  "word": "непрерывный",
+  "pron": "nepreryvnyy",
+  "pos": "adj",
+  "meaning": "continuous, incessant"
+ },
+ {
+  "word": "делать вывод",
+  "pron": "delat vyvod",
+  "pos": "verb",
+  "meaning": "to draw a conclusion, infer"
+ },
+ {
+  "word": "честность",
+  "pron": "chestnost",
+  "pos": "noun",
+  "meaning": "honesty, integrity"
+ },
+ {
+  "word": "риторика",
+  "pron": "ritorika",
+  "pos": "noun",
+  "meaning": "rhetoric"
+ },
+ {
+  "word": "обобщать",
+  "pron": "obobshchat",
+  "pos": "verb",
+  "meaning": "to generalize, summarize"
+ },
+ {
+  "word": "подрывать",
+  "pron": "podryvat",
+  "pos": "verb",
+  "meaning": "to undermine"
+ },
+ {
+  "word": "осторожный",
+  "pron": "ostorozhnyy",
+  "pos": "adj",
+  "meaning": "cautious, wary"
+ },
+ {
+  "word": "отстаивать",
+  "pron": "otstaivat",
+  "pos": "verb",
+  "meaning": "to advocate, stand up for"
+ },
+ {
+  "word": "катализатор",
+  "pron": "katalizator",
+  "pos": "noun",
+  "meaning": "catalyst"
+ },
+ {
+  "word": "усердный",
+  "pron": "userdnyy",
+  "pos": "adj",
+  "meaning": "diligent"
+ },
+ {
+  "word": "проницательный",
+  "pron": "pronitsatelnyy",
+  "pos": "adj",
+  "meaning": "perceptive, insightful"
+ },
+ {
+  "word": "вызов",
+  "pron": "vyzov",
+  "pos": "noun",
+  "meaning": "challenge"
+ },
+ {
+  "word": "знание",
+  "pron": "znaniye",
+  "pos": "noun",
+  "meaning": "knowledge"
+ },
+ {
+  "word": "исследование",
+  "pron": "issledovaniye",
+  "pos": "noun",
+  "meaning": "research, study"
+ },
+ {
+  "word": "анализ",
+  "pron": "analiz",
+  "pos": "noun",
+  "meaning": "analysis"
+ },
+ {
+  "word": "доказательство",
+  "pron": "dokazatelstvo",
+  "pos": "noun",
+  "meaning": "proof, evidence"
+ },
+ {
+  "word": "явление",
+  "pron": "yavleniye",
+  "pos": "noun",
+  "meaning": "phenomenon"
+ },
+ {
+  "word": "постепенный",
+  "pron": "postepennyy",
+  "pos": "adj",
+  "meaning": "gradual"
+ },
+ {
+  "word": "устойчивый",
+  "pron": "ustoychivyy",
+  "pos": "adj",
+  "meaning": "sustainable, stable"
+ },
+ {
+  "word": "способствовать",
+  "pron": "sposobstvovat",
+  "pos": "verb",
+  "meaning": "to promote, contribute to"
+ },
+ {
+  "word": "метод",
+  "pron": "metod",
+  "pos": "noun",
+  "meaning": "method"
+ },
+ {
+  "word": "тем не менее",
+  "pron": "tem ne meneye",
+  "pos": "adv",
+  "meaning": "nevertheless"
+ },
+ {
+  "word": "кроме того",
+  "pron": "krome togo",
+  "pos": "adv",
+  "meaning": "besides, moreover"
+ },
+ {
+  "word": "основополагающий",
+  "pron": "osnovopolagayushchiy",
+  "pos": "adj",
+  "meaning": "fundamental"
+ },
+ {
+  "word": "понятие",
+  "pron": "ponyatiye",
+  "pos": "noun",
+  "meaning": "concept, notion"
+ },
+ {
+  "word": "теория",
+  "pron": "teoriya",
+  "pos": "noun",
+  "meaning": "theory"
+ },
+ {
+  "word": "термин",
+  "pron": "termin",
+  "pos": "noun",
+  "meaning": "term"
+ },
+ {
+  "word": "объективный",
+  "pron": "obyektivnyy",
+  "pos": "adj",
+  "meaning": "objective"
+ },
+ {
+  "word": "субъективный",
+  "pron": "subyektivnyy",
+  "pos": "adj",
+  "meaning": "subjective"
+ },
+ {
+  "word": "противоречие",
+  "pron": "protivorechiye",
+  "pos": "noun",
+  "meaning": "contradiction"
+ },
+ {
+  "word": "сравнение",
+  "pron": "sravneniye",
+  "pos": "noun",
+  "meaning": "comparison"
+ },
+ {
+  "word": "предположение",
+  "pron": "predpolozheniye",
+  "pos": "noun",
+  "meaning": "assumption"
+ },
+ {
+  "word": "логика",
+  "pron": "logika",
+  "pos": "noun",
+  "meaning": "logic"
+ },
+ {
+  "word": "абстрактный",
+  "pron": "abstraktnyy",
+  "pos": "adj",
+  "meaning": "abstract"
+ },
+ {
+  "word": "творчество",
+  "pron": "tvorchestvo",
+  "pos": "noun",
+  "meaning": "creativity"
+ },
+ {
+  "word": "оценивать",
+  "pron": "otsenivat",
+  "pos": "verb",
+  "meaning": "to evaluate"
+ },
+ {
+  "word": "подчёркивать",
+  "pron": "podchyorkivat",
+  "pos": "verb",
+  "meaning": "to emphasize"
+ }
+]

@@ -1,0 +1,362 @@
+[
+ {
+  "word": "éphémère",
+  "pos": "adj",
+  "meaning": "ephemeral, short-lived"
+ },
+ {
+  "word": "omniprésent",
+  "pos": "adj",
+  "meaning": "ubiquitous"
+ },
+ {
+  "word": "méticuleux",
+  "pos": "adj",
+  "meaning": "meticulous"
+ },
+ {
+  "word": "pragmatique",
+  "pos": "adj",
+  "meaning": "pragmatic"
+ },
+ {
+  "word": "ambigu",
+  "pos": "adj",
+  "meaning": "ambiguous"
+ },
+ {
+  "word": "corroborer",
+  "pos": "verb",
+  "meaning": "to corroborate"
+ },
+ {
+  "word": "paradigme",
+  "pos": "noun",
+  "meaning": "paradigm"
+ },
+ {
+  "word": "empirique",
+  "pos": "adj",
+  "meaning": "empirical"
+ },
+ {
+  "word": "atténuer",
+  "pos": "verb",
+  "meaning": "to mitigate, lessen"
+ },
+ {
+  "word": "ésotérique",
+  "pos": "adj",
+  "meaning": "esoteric"
+ },
+ {
+  "word": "bienveillant",
+  "pos": "adj",
+  "meaning": "benevolent, kind"
+ },
+ {
+  "word": "élucider",
+  "pos": "verb",
+  "meaning": "to elucidate, clarify"
+ },
+ {
+  "word": "énigmatique",
+  "pos": "adj",
+  "meaning": "enigmatic"
+ },
+ {
+  "word": "aggraver",
+  "pos": "verb",
+  "meaning": "to exacerbate, worsen"
+ },
+ {
+  "word": "hypothèse",
+  "pos": "noun",
+  "meaning": "hypothesis"
+ },
+ {
+  "word": "inhérent",
+  "pos": "adj",
+  "meaning": "inherent"
+ },
+ {
+  "word": "anodin",
+  "pos": "adj",
+  "meaning": "harmless, insignificant"
+ },
+ {
+  "word": "laconique",
+  "pos": "adj",
+  "meaning": "laconic"
+ },
+ {
+  "word": "lucide",
+  "pos": "adj",
+  "meaning": "lucid, clear-sighted"
+ },
+ {
+  "word": "magnanime",
+  "pos": "adj",
+  "meaning": "magnanimous"
+ },
+ {
+  "word": "nuance",
+  "pos": "noun",
+  "meaning": "nuance"
+ },
+ {
+  "word": "désuet",
+  "pos": "adj",
+  "meaning": "obsolete, outdated"
+ },
+ {
+  "word": "pénurie",
+  "pos": "noun",
+  "meaning": "shortage, scarcity"
+ },
+ {
+  "word": "plausible",
+  "pos": "adj",
+  "meaning": "plausible"
+ },
+ {
+  "word": "précoce",
+  "pos": "adj",
+  "meaning": "precocious, early"
+ },
+ {
+  "word": "prudent",
+  "pos": "adj",
+  "meaning": "prudent, careful"
+ },
+ {
+  "word": "réciproque",
+  "pos": "adj",
+  "meaning": "reciprocal"
+ },
+ {
+  "word": "résilient",
+  "pos": "adj",
+  "meaning": "resilient"
+ },
+ {
+  "word": "scruter",
+  "pos": "verb",
+  "meaning": "to scrutinize"
+ },
+ {
+  "word": "superflu",
+  "pos": "adj",
+  "meaning": "superfluous"
+ },
+ {
+  "word": "tenace",
+  "pos": "adj",
+  "meaning": "tenacious"
+ },
+ {
+  "word": "justifier",
+  "pos": "verb",
+  "meaning": "to justify, vindicate"
+ },
+ {
+  "word": "volatil",
+  "pos": "adj",
+  "meaning": "volatile"
+ },
+ {
+  "word": "soulager",
+  "pos": "verb",
+  "meaning": "to alleviate, relieve"
+ },
+ {
+  "word": "anomalie",
+  "pos": "noun",
+  "meaning": "anomaly"
+ },
+ {
+  "word": "arbitraire",
+  "pos": "adj",
+  "meaning": "arbitrary"
+ },
+ {
+  "word": "cohérent",
+  "pos": "adj",
+  "meaning": "coherent"
+ },
+ {
+  "word": "exhaustif",
+  "pos": "adj",
+  "meaning": "comprehensive, exhaustive"
+ },
+ {
+  "word": "contempler",
+  "pos": "verb",
+  "meaning": "to contemplate"
+ },
+ {
+  "word": "discerner",
+  "pos": "verb",
+  "meaning": "to discern"
+ },
+ {
+  "word": "éloquent",
+  "pos": "adj",
+  "meaning": "eloquent"
+ },
+ {
+  "word": "faisable",
+  "pos": "adj",
+  "meaning": "feasible"
+ },
+ {
+  "word": "implicite",
+  "pos": "adj",
+  "meaning": "implicit"
+ },
+ {
+  "word": "incessant",
+  "pos": "adj",
+  "meaning": "incessant"
+ },
+ {
+  "word": "déduire",
+  "pos": "verb",
+  "meaning": "to infer, deduce"
+ },
+ {
+  "word": "intégrité",
+  "pos": "noun",
+  "meaning": "integrity"
+ },
+ {
+  "word": "proliférer",
+  "pos": "verb",
+  "meaning": "to proliferate"
+ },
+ {
+  "word": "rhétorique",
+  "pos": "noun",
+  "meaning": "rhetoric"
+ },
+ {
+  "word": "synthétiser",
+  "pos": "verb",
+  "meaning": "to synthesize"
+ },
+ {
+  "word": "saper",
+  "pos": "verb",
+  "meaning": "to undermine"
+ },
+ {
+  "word": "verbeux",
+  "pos": "adj",
+  "meaning": "verbose"
+ },
+ {
+  "word": "méfiant",
+  "pos": "adj",
+  "meaning": "wary, distrustful"
+ },
+ {
+  "word": "prôner",
+  "pos": "verb",
+  "meaning": "to advocate"
+ },
+ {
+  "word": "catalyseur",
+  "pos": "noun",
+  "meaning": "catalyst"
+ },
+ {
+  "word": "assidu",
+  "pos": "adj",
+  "meaning": "diligent, assiduous"
+ },
+ {
+  "word": "perspicace",
+  "pos": "adj",
+  "meaning": "perceptive, shrewd"
+ },
+ {
+  "word": "enjeu",
+  "pos": "noun",
+  "meaning": "stake, what is at stake"
+ },
+ {
+  "word": "savoir",
+  "pos": "noun",
+  "meaning": "knowledge"
+ },
+ {
+  "word": "recherche",
+  "pos": "noun",
+  "meaning": "research"
+ },
+ {
+  "word": "démarche",
+  "pos": "noun",
+  "meaning": "approach, process"
+ },
+ {
+  "word": "néanmoins",
+  "pos": "adv",
+  "meaning": "nevertheless"
+ },
+ {
+  "word": "d'ailleurs",
+  "pos": "adv",
+  "meaning": "moreover, besides"
+ },
+ {
+  "word": "davantage",
+  "pos": "adv",
+  "meaning": "more, further"
+ },
+ {
+  "word": "désormais",
+  "pos": "adv",
+  "meaning": "from now on"
+ },
+ {
+  "word": "susciter",
+  "pos": "verb",
+  "meaning": "to arouse, give rise to"
+ },
+ {
+  "word": "envisager",
+  "pos": "verb",
+  "meaning": "to consider, envisage"
+ },
+ {
+  "word": "mettre en œuvre",
+  "pos": "verb",
+  "meaning": "to implement"
+ },
+ {
+  "word": "souligner",
+  "pos": "verb",
+  "meaning": "to emphasize, underline"
+ },
+ {
+  "word": "quotidien",
+  "pos": "adj",
+  "meaning": "daily, everyday"
+ },
+ {
+  "word": "indispensable",
+  "pos": "adj",
+  "meaning": "indispensable"
+ },
+ {
+  "word": "approfondir",
+  "pos": "verb",
+  "meaning": "to deepen, explore in depth"
+ },
+ {
+  "word": "constat",
+  "pos": "noun",
+  "meaning": "observation, finding"
+ }
+]

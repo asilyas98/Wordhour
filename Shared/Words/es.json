@@ -1,0 +1,362 @@
+[
+ {
+  "word": "efímero",
+  "pos": "adj",
+  "meaning": "ephemeral, short-lived"
+ },
+ {
+  "word": "ubicuo",
+  "pos": "adj",
+  "meaning": "ubiquitous, everywhere"
+ },
+ {
+  "word": "meticuloso",
+  "pos": "adj",
+  "meaning": "meticulous"
+ },
+ {
+  "word": "pragmático",
+  "pos": "adj",
+  "meaning": "pragmatic"
+ },
+ {
+  "word": "ambiguo",
+  "pos": "adj",
+  "meaning": "ambiguous"
+ },
+ {
+  "word": "corroborar",
+  "pos": "verb",
+  "meaning": "to corroborate, confirm"
+ },
+ {
+  "word": "paradigma",
+  "pos": "noun",
+  "meaning": "paradigm"
+ },
+ {
+  "word": "empírico",
+  "pos": "adj",
+  "meaning": "empirical"
+ },
+ {
+  "word": "mitigar",
+  "pos": "verb",
+  "meaning": "to mitigate, lessen"
+ },
+ {
+  "word": "esotérico",
+  "pos": "adj",
+  "meaning": "esoteric"
+ },
+ {
+  "word": "benévolo",
+  "pos": "adj",
+  "meaning": "benevolent, kind"
+ },
+ {
+  "word": "elucidar",
+  "pos": "verb",
+  "meaning": "to elucidate, clarify"
+ },
+ {
+  "word": "enigmático",
+  "pos": "adj",
+  "meaning": "enigmatic, mysterious"
+ },
+ {
+  "word": "exacerbar",
+  "pos": "verb",
+  "meaning": "to exacerbate, worsen"
+ },
+ {
+  "word": "hipótesis",
+  "pos": "noun",
+  "meaning": "hypothesis"
+ },
+ {
+  "word": "inherente",
+  "pos": "adj",
+  "meaning": "inherent"
+ },
+ {
+  "word": "inocuo",
+  "pos": "adj",
+  "meaning": "harmless, innocuous"
+ },
+ {
+  "word": "lacónico",
+  "pos": "adj",
+  "meaning": "laconic, brief"
+ },
+ {
+  "word": "lúcido",
+  "pos": "adj",
+  "meaning": "lucid, clear-minded"
+ },
+ {
+  "word": "magnánimo",
+  "pos": "adj",
+  "meaning": "magnanimous"
+ },
+ {
+  "word": "matiz",
+  "pos": "noun",
+  "meaning": "nuance, shade"
+ },
+ {
+  "word": "obsoleto",
+  "pos": "adj",
+  "meaning": "obsolete"
+ },
+ {
+  "word": "escasez",
+  "pos": "noun",
+  "meaning": "scarcity, shortage"
+ },
+ {
+  "word": "verosímil",
+  "pos": "adj",
+  "meaning": "plausible, believable"
+ },
+ {
+  "word": "precoz",
+  "pos": "adj",
+  "meaning": "precocious, early"
+ },
+ {
+  "word": "prudente",
+  "pos": "adj",
+  "meaning": "prudent, careful"
+ },
+ {
+  "word": "recíproco",
+  "pos": "adj",
+  "meaning": "reciprocal, mutual"
+ },
+ {
+  "word": "resiliente",
+  "pos": "adj",
+  "meaning": "resilient"
+ },
+ {
+  "word": "escudriñar",
+  "pos": "verb",
+  "meaning": "to scrutinize"
+ },
+ {
+  "word": "superfluo",
+  "pos": "adj",
+  "meaning": "superfluous"
+ },
+ {
+  "word": "tenaz",
+  "pos": "adj",
+  "meaning": "tenacious"
+ },
+ {
+  "word": "reivindicar",
+  "pos": "verb",
+  "meaning": "to vindicate; to claim (a right)"
+ },
+ {
+  "word": "volátil",
+  "pos": "adj",
+  "meaning": "volatile"
+ },
+ {
+  "word": "aliviar",
+  "pos": "verb",
+  "meaning": "to alleviate, relieve"
+ },
+ {
+  "word": "anomalía",
+  "pos": "noun",
+  "meaning": "anomaly"
+ },
+ {
+  "word": "arbitrario",
+  "pos": "adj",
+  "meaning": "arbitrary"
+ },
+ {
+  "word": "coherente",
+  "pos": "adj",
+  "meaning": "coherent"
+ },
+ {
+  "word": "exhaustivo",
+  "pos": "adj",
+  "meaning": "comprehensive, thorough"
+ },
+ {
+  "word": "contemplar",
+  "pos": "verb",
+  "meaning": "to contemplate"
+ },
+ {
+  "word": "discernir",
+  "pos": "verb",
+  "meaning": "to discern"
+ },
+ {
+  "word": "elocuente",
+  "pos": "adj",
+  "meaning": "eloquent"
+ },
+ {
+  "word": "factible",
+  "pos": "adj",
+  "meaning": "feasible"
+ },
+ {
+  "word": "implícito",
+  "pos": "adj",
+  "meaning": "implicit"
+ },
+ {
+  "word": "incesante",
+  "pos": "adj",
+  "meaning": "incessant"
+ },
+ {
+  "word": "inferir",
+  "pos": "verb",
+  "meaning": "to infer"
+ },
+ {
+  "word": "integridad",
+  "pos": "noun",
+  "meaning": "integrity"
+ },
+ {
+  "word": "proliferar",
+  "pos": "verb",
+  "meaning": "to proliferate"
+ },
+ {
+  "word": "retórica",
+  "pos": "noun",
+  "meaning": "rhetoric"
+ },
+ {
+  "word": "sintetizar",
+  "pos": "verb",
+  "meaning": "to synthesize"
+ },
+ {
+  "word": "socavar",
+  "pos": "verb",
+  "meaning": "to undermine"
+ },
+ {
+  "word": "prolijo",
+  "pos": "adj",
+  "meaning": "long-winded, verbose"
+ },
+ {
+  "word": "cauteloso",
+  "pos": "adj",
+  "meaning": "wary, cautious"
+ },
+ {
+  "word": "abogar por",
+  "pos": "verb",
+  "meaning": "to advocate for"
+ },
+ {
+  "word": "catalizador",
+  "pos": "noun",
+  "meaning": "catalyst"
+ },
+ {
+  "word": "diligente",
+  "pos": "adj",
+  "meaning": "diligent"
+ },
+ {
+  "word": "perspicaz",
+  "pos": "adj",
+  "meaning": "perceptive, shrewd"
+ },
+ {
+  "word": "desafío",
+  "pos": "noun",
+  "meaning": "challenge"
+ },
+ {
+  "word": "conocimiento",
+  "pos": "noun",
+  "meaning": "knowledge"
+ },
+ {
+  "word": "investigación",
+  "pos": "noun",
+  "meaning": "research, investigation"
+ },
+ {
+  "word": "análisis",
+  "pos": "noun",
+  "meaning": "analysis"
+ },
+ {
+  "word": "argumento",
+  "pos": "noun",
+  "meaning": "argument"
+ },
+ {
+  "word": "evidencia",
+  "pos": "noun",
+  "meaning": "evidence"
+ },
+ {
+  "word": "fenómeno",
+  "pos": "noun",
+  "meaning": "phenomenon"
+ },
+ {
+  "word": "paulatino",
+  "pos": "adj",
+  "meaning": "gradual"
+ },
+ {
+  "word": "sostenible",
+  "pos": "adj",
+  "meaning": "sustainable"
+ },
+ {
+  "word": "fomentar",
+  "pos": "verb",
+  "meaning": "to foster, promote"
+ },
+ {
+  "word": "desempeñar",
+  "pos": "verb",
+  "meaning": "to carry out, perform (a role)"
+ },
+ {
+  "word": "plantear",
+  "pos": "verb",
+  "meaning": "to raise, pose (a question)"
+ },
+ {
+  "word": "asimismo",
+  "pos": "adv",
+  "meaning": "likewise, also"
+ },
+ {
+  "word": "no obstante",
+  "pos": "conj",
+  "meaning": "nevertheless"
+ },
+ {
+  "word": "cotidiano",
+  "pos": "adj",
+  "meaning": "everyday, daily"
+ },
+ {
+  "word": "imprescindible",
+  "pos": "adj",
+  "meaning": "essential, indispensable"
+ }
+]

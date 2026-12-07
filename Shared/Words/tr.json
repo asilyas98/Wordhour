@@ -1,0 +1,362 @@
+[
+ {
+  "word": "geçici",
+  "pos": "adj",
+  "meaning": "temporary, ephemeral"
+ },
+ {
+  "word": "yaygın",
+  "pos": "adj",
+  "meaning": "widespread, common"
+ },
+ {
+  "word": "titiz",
+  "pos": "adj",
+  "meaning": "meticulous"
+ },
+ {
+  "word": "gerçekçi",
+  "pos": "adj",
+  "meaning": "realistic, pragmatic"
+ },
+ {
+  "word": "belirsiz",
+  "pos": "adj",
+  "meaning": "ambiguous, uncertain"
+ },
+ {
+  "word": "doğrulamak",
+  "pos": "verb",
+  "meaning": "to verify, corroborate"
+ },
+ {
+  "word": "paradigma",
+  "pos": "noun",
+  "meaning": "paradigm"
+ },
+ {
+  "word": "deneysel",
+  "pos": "adj",
+  "meaning": "experimental, empirical"
+ },
+ {
+  "word": "hafifletmek",
+  "pos": "verb",
+  "meaning": "to mitigate, ease"
+ },
+ {
+  "word": "hipotez",
+  "pos": "noun",
+  "meaning": "hypothesis"
+ },
+ {
+  "word": "içkin",
+  "pos": "adj",
+  "meaning": "inherent, immanent"
+ },
+ {
+  "word": "zararsız",
+  "pos": "adj",
+  "meaning": "harmless"
+ },
+ {
+  "word": "özlü",
+  "pos": "adj",
+  "meaning": "concise, pithy"
+ },
+ {
+  "word": "berrak",
+  "pos": "adj",
+  "meaning": "clear, lucid"
+ },
+ {
+  "word": "cömert",
+  "pos": "adj",
+  "meaning": "generous"
+ },
+ {
+  "word": "nüans",
+  "pos": "noun",
+  "meaning": "nuance"
+ },
+ {
+  "word": "eskimiş",
+  "pos": "adj",
+  "meaning": "outdated, obsolete"
+ },
+ {
+  "word": "kıtlık",
+  "pos": "noun",
+  "meaning": "scarcity, shortage"
+ },
+ {
+  "word": "makul",
+  "pos": "adj",
+  "meaning": "reasonable, plausible"
+ },
+ {
+  "word": "ihtiyatlı",
+  "pos": "adj",
+  "meaning": "prudent, cautious"
+ },
+ {
+  "word": "karşılıklı",
+  "pos": "adj",
+  "meaning": "mutual, reciprocal"
+ },
+ {
+  "word": "dayanıklı",
+  "pos": "adj",
+  "meaning": "resilient, durable"
+ },
+ {
+  "word": "incelemek",
+  "pos": "verb",
+  "meaning": "to examine, scrutinize"
+ },
+ {
+  "word": "gereksiz",
+  "pos": "adj",
+  "meaning": "unnecessary, superfluous"
+ },
+ {
+  "word": "azimli",
+  "pos": "adj",
+  "meaning": "determined, tenacious"
+ },
+ {
+  "word": "değişken",
+  "pos": "adj",
+  "meaning": "variable, volatile"
+ },
+ {
+  "word": "anomali",
+  "pos": "noun",
+  "meaning": "anomaly"
+ },
+ {
+  "word": "keyfi",
+  "pos": "adj",
+  "meaning": "arbitrary"
+ },
+ {
+  "word": "tutarlı",
+  "pos": "adj",
+  "meaning": "consistent, coherent"
+ },
+ {
+  "word": "kapsamlı",
+  "pos": "adj",
+  "meaning": "comprehensive"
+ },
+ {
+  "word": "tefekkür etmek",
+  "pos": "verb",
+  "meaning": "to contemplate"
+ },
+ {
+  "word": "ayırt etmek",
+  "pos": "verb",
+  "meaning": "to discern, distinguish"
+ },
+ {
+  "word": "belagatli",
+  "pos": "adj",
+  "meaning": "eloquent"
+ },
+ {
+  "word": "uygulanabilir",
+  "pos": "adj",
+  "meaning": "feasible, applicable"
+ },
+ {
+  "word": "örtük",
+  "pos": "adj",
+  "meaning": "implicit"
+ },
+ {
+  "word": "aralıksız",
+  "pos": "adj",
+  "meaning": "incessant, nonstop"
+ },
+ {
+  "word": "çıkarım yapmak",
+  "pos": "verb",
+  "meaning": "to infer"
+ },
+ {
+  "word": "dürüstlük",
+  "pos": "noun",
+  "meaning": "honesty, integrity"
+ },
+ {
+  "word": "hitabet",
+  "pos": "noun",
+  "meaning": "rhetoric, oratory"
+ },
+ {
+  "word": "sentezlemek",
+  "pos": "verb",
+  "meaning": "to synthesize"
+ },
+ {
+  "word": "baltalamak",
+  "pos": "verb",
+  "meaning": "to undermine"
+ },
+ {
+  "word": "temkinli",
+  "pos": "adj",
+  "meaning": "wary, cautious"
+ },
+ {
+  "word": "savunmak",
+  "pos": "verb",
+  "meaning": "to advocate, defend"
+ },
+ {
+  "word": "katalizör",
+  "pos": "noun",
+  "meaning": "catalyst"
+ },
+ {
+  "word": "çalışkan",
+  "pos": "adj",
+  "meaning": "diligent, hardworking"
+ },
+ {
+  "word": "sezgili",
+  "pos": "adj",
+  "meaning": "perceptive, intuitive"
+ },
+ {
+  "word": "meydan okuma",
+  "pos": "noun",
+  "meaning": "challenge"
+ },
+ {
+  "word": "bilgi",
+  "pos": "noun",
+  "meaning": "knowledge, information"
+ },
+ {
+  "word": "araştırma",
+  "pos": "noun",
+  "meaning": "research"
+ },
+ {
+  "word": "çözümleme",
+  "pos": "noun",
+  "meaning": "analysis"
+ },
+ {
+  "word": "kanıt",
+  "pos": "noun",
+  "meaning": "evidence, proof"
+ },
+ {
+  "word": "olgu",
+  "pos": "noun",
+  "meaning": "phenomenon, fact"
+ },
+ {
+  "word": "kademeli",
+  "pos": "adj",
+  "meaning": "gradual"
+ },
+ {
+  "word": "sürdürülebilir",
+  "pos": "adj",
+  "meaning": "sustainable"
+ },
+ {
+  "word": "teşvik etmek",
+  "pos": "verb",
+  "meaning": "to encourage, foster"
+ },
+ {
+  "word": "yöntem",
+  "pos": "noun",
+  "meaning": "method"
+ },
+ {
+  "word": "bununla birlikte",
+  "pos": "conj",
+  "meaning": "nevertheless"
+ },
+ {
+  "word": "ayrıca",
+  "pos": "adv",
+  "meaning": "moreover, also"
+ },
+ {
+  "word": "temel",
+  "pos": "adj",
+  "meaning": "fundamental, basic"
+ },
+ {
+  "word": "kavram",
+  "pos": "noun",
+  "meaning": "concept"
+ },
+ {
+  "word": "kuram",
+  "pos": "noun",
+  "meaning": "theory"
+ },
+ {
+  "word": "terim",
+  "pos": "noun",
+  "meaning": "term"
+ },
+ {
+  "word": "nesnel",
+  "pos": "adj",
+  "meaning": "objective"
+ },
+ {
+  "word": "öznel",
+  "pos": "adj",
+  "meaning": "subjective"
+ },
+ {
+  "word": "çelişki",
+  "pos": "noun",
+  "meaning": "contradiction"
+ },
+ {
+  "word": "karşılaştırma",
+  "pos": "noun",
+  "meaning": "comparison"
+ },
+ {
+  "word": "varsayım",
+  "pos": "noun",
+  "meaning": "assumption"
+ },
+ {
+  "word": "mantık",
+  "pos": "noun",
+  "meaning": "logic"
+ },
+ {
+  "word": "soyut",
+  "pos": "adj",
+  "meaning": "abstract"
+ },
+ {
+  "word": "yaratıcılık",
+  "pos": "noun",
+  "meaning": "creativity"
+ },
+ {
+  "word": "sorgulamak",
+  "pos": "verb",
+  "meaning": "to question"
+ },
+ {
+  "word": "değerlendirmek",
+  "pos": "verb",
+  "meaning": "to evaluate"
+ }
+]
