@@ -7,9 +7,12 @@ workflows:
       app_store_connect: Codemagic
     environment:
       ios_signing:
-        distribution_type: app_store
-        # Fetches profiles for the app and its extension (com.simpleai.wordhour.widget)
-        bundle_identifier: com.simpleai.wordhour
+        # Reference names set in Codemagic → Team settings → Code signing identities
+        provisioning_profiles:
+          - wordhour_app
+          - wordhour_widget
+        certificates:
+          - DISTRIBUTION_CERT_REFERENCE   # replace with your Apple Distribution certificate's reference name
       xcode: latest
     scripts:
       - name: Install XcodeGen
@@ -21,7 +24,11 @@ workflows:
       - name: Apply signing profiles
         script: xcode-project use-profiles
       - name: Build IPA
-        script: xcode-project build-ipa --project "WordHour.xcodeproj" --scheme "WordHour"
+        script: |
+          xcode-project build-ipa \
+            --project "WordHour.xcodeproj" \
+            --scheme "WordHour" \
+            --disable-xcpretty
     artifacts:
       - build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
