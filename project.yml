@@ -72,5 +72,5 @@ targets:
           - group.com.simpleai.wordhour
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.simpleai.wordhour.widget
+        PRODUCT_BUNDLE_IDENTIFIER: com.simpleai.wordhour
         SKIP_INSTALL: YES
