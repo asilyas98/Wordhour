@@ -16,7 +16,6 @@ workflows:
           # All available certificates; Codemagic uses whichever one the profiles were made with
           - vozi
           - nw
-          - 3H1IUVJ0
       xcode: latest
     scripts:
       - name: Install XcodeGen
