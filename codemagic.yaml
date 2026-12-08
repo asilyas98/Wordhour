@@ -11,7 +11,7 @@ workflows:
         # → Code signing identities. They must match exactly.
         provisioning_profiles:
           - wordhour          # com.simpleai.wordhour
-          - wordhour_widget   # com.simpleai.wordhour.widget
+          - "wordhour widget" # com.simpleai.wordhour.widget
         certificates:
           - CHANGE_ME         # name shown on the "iOS certificates" tab
       xcode: latest
