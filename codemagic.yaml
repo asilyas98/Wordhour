@@ -7,12 +7,13 @@ workflows:
       app_store_connect: Codemagic
     environment:
       ios_signing:
-        # Reference names set in Codemagic → Team settings → Code signing identities
+        # Reference names from Codemagic → Team settings → codemagic.yaml settings
+        # → Code signing identities. They must match exactly.
         provisioning_profiles:
-          - wordhour_app
-          - wordhour_widget
+          - wordhour          # com.simpleai.wordhour
+          - wordhour_widget   # com.simpleai.wordhour.widget
         certificates:
-          - DISTRIBUTION_CERT_REFERENCE   # replace with your Apple Distribution certificate's reference name
+          - CHANGE_ME         # name shown on the "iOS certificates" tab
       xcode: latest
     scripts:
       - name: Install XcodeGen
