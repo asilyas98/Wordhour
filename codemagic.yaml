@@ -3,38 +3,87 @@ workflows:
     name: WordHour iOS
     max_build_duration: 45
     instance_type: mac_mini_m2
+
     integrations:
       app_store_connect: Codemagic
+
     environment:
-      ios_signing:
-        # Reference names from Codemagic → Team settings → codemagic.yaml settings
-        # → Code signing identities. They must match exactly.
-        provisioning_profiles:
-          - wordhour          # com.simpleai.wordhour
-          - "wordhour widget" # com.simpleai.wordhour.widget
-        certificates:
-          # All available certificates; Codemagic uses whichever one the profiles were made with
-          - vozi
-          - nw
       xcode: latest
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.simpleai.wordhour
+
     scripts:
       - name: Install XcodeGen
         script: brew install xcodegen
+
       - name: Generate Xcode project
         script: xcodegen generate
+
       - name: Set build number
-        script: agvtool new-version -all $BUILD_NUMBER
+        script: agvtool new-version -all "$BUILD_NUMBER"
+
       - name: Apply signing profiles
-        script: xcode-project use-profiles
+        script: |
+          python3 - <<'PY'
+          import plistlib
+          import subprocess
+          from pathlib import Path
+
+          expected_bundle_ids = {
+              "com.simpleai.wordhour",
+              "com.simpleai.wordhour.widget",
+          }
+          profile_folders = (
+              Path.home() / "Library/Developer/Xcode/UserData/Provisioning Profiles",
+              Path.home() / "Library/MobileDevice/Provisioning Profiles",
+          )
+          found_bundle_ids = set()
+
+          for folder in profile_folders:
+              for path in sorted(folder.glob("*.mobileprovision")):
+                  result = subprocess.run(
+                      ["security", "cms", "-D", "-i", str(path)],
+                      capture_output=True,
+                  )
+                  if result.returncode != 0:
+                      print(f"Could not decode profile: {path.name}", flush=True)
+                      continue
+
+                  profile = plistlib.loads(result.stdout)
+                  entitlements = profile.get("Entitlements", {})
+                  app_id = entitlements.get("application-identifier", "")
+                  bundle_id = app_id.partition(".")[2]
+                  if bundle_id not in expected_bundle_ids:
+                      continue
+
+                  found_bundle_ids.add(bundle_id)
+                  groups = entitlements.get("com.apple.security.application-groups", [])
+                  print(
+                      f"{bundle_id} | {profile['Name']} | {profile['UUID']} "
+                      f"| App Groups: {groups}",
+                      flush=True,
+                  )
+
+          for bundle_id in sorted(expected_bundle_ids - found_bundle_ids):
+              print(f"No installed profile found for {bundle_id}", flush=True)
+          PY
+
+          xcode-project use-profiles \
+            --project "WordHour.xcodeproj" \
+            --code-signing-setup-verbose-logging
+
       - name: Build IPA
         script: |
           xcode-project build-ipa \
             --project "WordHour.xcodeproj" \
             --scheme "WordHour" \
             --disable-xcpretty
+
     artifacts:
       - build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
+
     publishing:
       app_store_connect:
         auth: integration
