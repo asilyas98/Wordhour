@@ -26,52 +26,66 @@ workflows:
       - name: Apply signing profiles
         script: |
           python3 - <<'PY'
+          from datetime import datetime
+          from pathlib import Path
           import plistlib
           import subprocess
-          from pathlib import Path
 
-          expected_bundle_ids = {
-              "com.simpleai.wordhour",
-              "com.simpleai.wordhour.widget",
-          }
-          profile_folders = (
+          team_id = "4P5W97X6P8"
+          app_group = "group.com.simpleai.wordhour"
+          app_ids = (
+              f"{team_id}.com.simpleai.wordhour",
+              f"{team_id}.com.simpleai.wordhour.widget",
+          )
+          folders = (
               Path.home() / "Library/Developer/Xcode/UserData/Provisioning Profiles",
               Path.home() / "Library/MobileDevice/Provisioning Profiles",
           )
-          found_bundle_ids = set()
+          candidates = {app_id: [] for app_id in app_ids}
 
-          for folder in profile_folders:
+          for folder in folders:
               for path in sorted(folder.glob("*.mobileprovision")):
-                  result = subprocess.run(
+                  decoded = subprocess.run(
                       ["security", "cms", "-D", "-i", str(path)],
                       capture_output=True,
                   )
-                  if result.returncode != 0:
-                      print(f"Could not decode profile: {path.name}", flush=True)
+                  if decoded.returncode:
+                      print(f"Could not decode {path.name}", flush=True)
                       continue
 
-                  profile = plistlib.loads(result.stdout)
-                  entitlements = profile.get("Entitlements", {})
-                  app_id = entitlements.get("application-identifier", "")
-                  bundle_id = app_id.partition(".")[2]
-                  if bundle_id not in expected_bundle_ids:
+                  profile = plistlib.loads(decoded.stdout)
+                  entitlements = profile["Entitlements"]
+                  app_id = entitlements.get("application-identifier")
+                  if app_id not in candidates:
                       continue
 
-                  found_bundle_ids.add(bundle_id)
                   groups = entitlements.get("com.apple.security.application-groups", [])
                   print(
-                      f"{bundle_id} | {profile['Name']} | {profile['UUID']} "
-                      f"| App Groups: {groups}",
+                      f"{app_id} | {profile['Name']} | {profile['UUID']} | App Groups: {groups}",
                       flush=True,
                   )
+                  expires = profile["ExpirationDate"]
+                  if app_group in groups and expires > datetime.now(expires.tzinfo):
+                      candidates[app_id].append((profile["CreationDate"], path))
 
-          for bundle_id in sorted(expected_bundle_ids - found_bundle_ids):
-              print(f"No installed profile found for {bundle_id}", flush=True)
+          missing = [app_id for app_id, profiles in candidates.items() if not profiles]
+          if missing:
+              raise SystemExit(
+                  f"Missing unexpired App Store profiles with {app_group} for: "
+                  + ", ".join(missing)
+                  + ". Upload the regenerated profiles in Codemagic Code signing identities."
+              )
+
+          command = [
+              "xcode-project", "use-profiles", "--project", "WordHour.xcodeproj",
+              "--code-signing-setup-verbose-logging",
+          ]
+          for app_id in app_ids:
+              _, path = max(candidates[app_id], key=lambda entry: entry[0])
+              print(f"Applying {path.name} for {app_id}", flush=True)
+              command.extend(["--profile", str(path)])
+          subprocess.run(command, check=True)
           PY
-
-          xcode-project use-profiles \
-            --project "WordHour.xcodeproj" \
-            --code-signing-setup-verbose-logging
 
       - name: Build IPA
         script: |
